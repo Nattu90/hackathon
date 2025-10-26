@@ -1,0 +1,96 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f7fff7;
+  margin: 0;
+  color: #333;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(rgba(46, 139, 87, 0.8), rgba(46, 139, 87, 0.8)),
+              url('images/teacher-bg.jpg') center/cover no-repeat;
+  text-align: center;
+  color: #fff;
+  padding: 80px 20px;
+}
+
+/* Intro Section */
+.intro-section {
+  text-align: center;
+  padding: 60px 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.intro-section p {
+  color: #555;
+  line-height: 1.8;
+}
+
+/* Form Section */
+.form-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.teacher-form {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 600px;
+  margin: 20px auto;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.teacher-form .form-group {
+  margin-bottom: 15px;
+}
+
+.teacher-form input,
+.teacher-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.teacher-form input:focus,
+.teacher-form textarea:focus {
+  border-color: #2e8b57;
+}
+
+/* Submit Button */
+.btn-submit {
+  background-color: #2e8b57;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: #256d45;
+}
+
+/* Back Button */
+.center-btn {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.back-home {
+  color: #2e8b57;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.back-home:hover {
+  text-decoration: underline;
+}

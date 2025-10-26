@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attendance | EchoLearn</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="attendance.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header hero">
+    <div class="hero-content">
+      <h1>Attendance</h1>
+      <p>Track your daily learning participation</p>
+    </div>
+  </header>
+
+  <!-- Attendance Section -->
+  <section class="attendance-section">
+    <h2>Class Attendance</h2>
+    <p class="attendance-intro">Teachers can update attendance; students can view their status below.</p>
+
+    <!-- Role Selector -->
+    <div class="role-select">
+      <label for="role">Select Role:</label>
+      <select id="role" onchange="toggleRole()">
+        <option value="student">Student</option>
+        <option value="teacher">Teacher</option>
+      </select>
+    </div>
+
+    <!-- Student View -->
+    <div id="student-view" class="attendance-view">
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Subject</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="student-table">
+          <tr><td>2025-10-20</td><td>Physics</td><td class="present">Present</td></tr>
+          <tr><td>2025-10-21</td><td>Math</td><td class="absent">Absent</td></tr>
+          <tr><td>2025-10-22</td><td>Chemistry</td><td class="present">Present</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Teacher View -->
+    <div id="teacher-view" class="attendance-view" style="display:none;">
+      <form id="attendance-form" class="attendance-form">
+        <input type="date" id="date" required>
+        <input type="text" id="subject" placeholder="Subject" required>
+        <select id="status">
+          <option value="present">Present</option>
+          <option value="absent">Absent</option>
+        </select>
+        <button type="submit">Add Attendance</button>
+      </form>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Subject</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="attendance-list">
+          <tr>
+            <td>2025-10-22</td>
+            <td>Biology</td>
+            <td class="present">Present</td>
+            <td><button class="delete-btn">Delete</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Back Button -->
+  <div class="center-btn">
+    <a href="index.html" class="back-home">← Back to Home</a>
+  </div>
+
+  <script>
+    // Toggle between teacher and student views
+    function toggleRole() {
+      const role = document.getElementById('role').value;
+      document.getElementById('student-view').style.display = role === 'student' ? 'block' : 'none';
+      document.getElementById('teacher-view').style.display = role === 'teacher' ? 'block' : 'none';
+    }
+
+    // Handle adding new attendance records
+    const form = document.getElementById('attendance-form');
+    const attendanceList = document.getElementById('attendance-list');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const date = document.getElementById('date').value;
+      const subject = document.getElementById('subject').value.trim();
+      const status = document.getElementById('status').value;
+
+      if (!date || !subject) {
+        alert("Please fill all fields before adding attendance.");
+        return;
+      }
+
+      // Create a new row
+      const row = document.createElement('tr');
+      row.innerHTML = `
+        <td>${date}</td>
+        <td>${subject}</td>
+        <td class="${status}">${status.charAt(0).toUpperCase() + status.slice(1)}</td>
+        <td><button class="delete-btn">Delete</button></td>
+      `;
+
+      // Append row to table
+      attendanceList.appendChild(row);
+
+      // Reset form
+      form.reset();
+
+      // Add delete functionality to the new row
+      row.querySelector('.delete-btn').addEventListener('click', () => {
+        row.remove();
+      });
+    });
+
+    // Delete existing attendance rows
+    document.querySelectorAll('.delete-btn').forEach(btn => {
+      btn.addEventListener('click', function () {
+        this.closest('tr').remove();
+      });
+    });
+  </script>
+
+</body>
+</html>

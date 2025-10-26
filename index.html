@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Echolearn - Rural Education</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="images/logo.png" alt="EduRural Logo">
+      <h1>EchoLearn</h1>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#ask">Ask a Teacher</a>
+      <a href="about.html">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#" class="btn-join">Join Now</a>
+
+    <!-- Mobile Menu Icon -->
+    <div class="menu-toggle" id="menu-toggle">
+      ☰
+    </div>
+  </header>
+
+  <script>
+    // Simple toggle for mobile menu
+    const toggle = document.getElementById('menu-toggle');
+    const nav = document.querySelector('.nav-links');
+
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+  </script>
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>Empowering Rural Students Through Digital Education</h1>
+    <p>Bridging the gap between villages and quality education with online classes, offline videos, and teacher support.</p>
+
+    <div class="hero-buttons">
+      <a href="#classes" class="btn-primary">Start Learning</a>
+      <a href="join as teacher.html" class="btn-secondary">Join as Teacher</a>
+    </div>
+  </div>
+</section>
+<!-- Problems Section -->
+<section class="problems" id="problems">
+  <h2>Challenges in Rural Education</h2>
+  <p class="problem-intro">
+    Rural students face several obstacles to access quality education. EchoLearn addresses these critical challenges.
+  </p>
+
+  <div class="problem-cards">
+
+    <!-- Lectures -->
+    <a href="lectures.html" class="problem-card">
+      <img src="https://img.icons8.com/ios-filled/100/2E8B57/classroom.png" alt="Lectures">
+      <h3>Lectures</h3>
+      <p>Many schools have fewer teachers, resulting in insufficient lectures for students.</p>
+    </a>
+
+    <!-- Notes -->
+    <a href="notes.html" class="problem-card">
+      <img src="https://img.icons8.com/ios-filled/100/2E8B57/video.png" alt="Notes">
+      <h3>Notes</h3>
+      <p>Students lack access to video lessons that can enhance learning outside the classroom.</p>
+    </a>
+
+    <!-- Audio Lessons -->
+    <a href="audio.html" class="problem-card">
+      <img src="https://img.icons8.com/ios-filled/100/2E8B57/podcast.png" alt="Audio Lessons">
+      <h3>Audio Lessons</h3>
+      <p>Audio lectures can help students learn during travel or offline, but are rarely available.</p>
+    </a>
+
+    <!-- Attendance -->
+    <a href="attendance.html" class="problem-card">
+      <img src="https://img.icons8.com/ios-filled/100/2E8B57/calendar.png" alt="Attendance">
+      <h3>Attendance</h3>
+      <p>Keep track of class participation and attendance with digital tools.</p>
+    </a>
+
+    <!-- Parent Counseling -->
+    <a href="parent-counseling.html" class="problem-card">
+      <img src="https://img.icons8.com/ios-filled/100/2E8B57/parenting.png" alt="Parent Counseling">
+      <h3>Parent Counseling</h3>
+      <p>Parents often need guidance to support their children’s learning and study habits effectively.</p>
+    </a>
+  </div>
+</section>
+
+  <div class="main-video">
+    <video controls poster="images/video-thumb.jpg">
+      <source src="assets/videos/sample-class.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <div class="video-gallery">
+    <div class="video-card">
+      <img src="images/thumb1.jpg" alt="Science">
+      <h3>Sciences</h3>
+    </div>
+    <div class="video-card">
+      <img src="images/thumb2.jpg" alt="Commerce">
+      <h3>Commerce</h3>
+    </div>
+    <div class="video-card">
+      <img src="images/thumb3.jpg" alt="Arts">
+      <h3>Arts</h3>
+    </div>
+    <div class="video-card">
+      <img src="images/thumb4.jpg" alt="Psychology">
+      <h3>Psychology</h3>
+    </div>
+  </div>
+
+  <div class="video-btns">
+    <a href="#more-videos" class="btn-primary">Watch More</a>
+    <a href="assets/videos/sample-class.mp4" class="btn-secondary" download>Download Videos</a>
+  </div>
+</section>
+<!-- Testimonials / Success Stories Section -->
+<section class="testimonials" id="testimonials">
+  <h2>Success Stories from Rural Learners</h2>
+  <p class="testimonials-intro">
+    Real voices from students and teachers whose lives have changed through digital education with EduRural.
+  </p>
+
+  <div class="testimonial-cards">
+    <div class="testimonial-card">
+      <img src="images/student1.jpg" alt="Student Testimonial">
+      <p class="quote">"Before EduRural, I had no access to science classes. Now, I attend virtual lessons every week and dream of becoming a doctor!"</p>
+      <h3>Riya Sharma</h3>
+      <span>Student, Uttar Pradesh</span>
+    </div>
+
+    <div class="testimonial-card">
+      <img src="images/teacher1.jpg" alt="Teacher Testimonial">
+      <p class="quote">"EduRural helped me reach hundreds of students across villages. It feels great to share knowledge beyond classroom walls."</p>
+      <h3>Mr. Rajesh Kumar</h3>
+      <span>Teacher, Bihar</span>
+    </div>
+
+    <div class="testimonial-card">
+      <img src="images/student2.jpg" alt="Student Testimonial">
+      <p class="quote">"With offline videos and free notes, I can study even when the internet isn’t available. It changed my routine completely!"</p>
+      <h3>Priya Verma</h3>
+      <span>Student, Rajasthan</span>
+    </div>
+  </div>
+</section>
+<!-- Contact / Get in Touch Section -->
+<section class="contact" id="contact">
+  <h2>Get in Touch</h2>
+  <p class="contact-intro">
+    Have a question, want to join as a teacher, or need help?  
+    Reach out — we’d love to hear from you!
+  </p>
+
+  <div class="contact-container">
+    <!-- Contact Form -->
+    <form class="contact-form" action="#" method="post">
+      <div class="form-group">
+        <input type="text" name="name" placeholder="Your Name" required>
+      </div>
+      <div class="form-group">
+        <input type="email" name="email" placeholder="Your Email" required>
+      </div>
+      <div class="form-group">
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      </div>
+      <button type="submit" class="btn-submit">Send Message</button>
+    </form>
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <h3>Contact Information</h3>
+      <p><strong>Email:</strong> support@edurural.org</p>
+      <p><strong>Phone:</strong> +91 98765 43210</p>
+      <p><strong>Address:</strong> EduRural HQ, New Delhi, India</p>
+
+      <div class="social-links">
+        <a href="#"><img src="https://img.icons8.com/ios-filled/30/2E8B57/facebook-new.png" alt="Facebook"></a>
+        <a href="#"><img src="https://img.icons8.com/ios-filled/30/2E8B57/instagram-new.png" alt="Instagram"></a>
+        <a href="#"><img src="https://img.icons8.com/ios-filled/30/2E8B57/youtube-play.png" alt="YouTube"></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- about us -->
+<section class="about us" id="about us">
+  <h2>Get in Touch</h2>
+  <p class="contact-intro">
+    Have a question, want to join as a teacher, or need help?  
+    Reach out — we’d love to hear from you!
+  </p>
+
+  <!-- Optional Google Map Embed -->
+  <div class="map-container">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14011.97229904542!2d77.2090216!3d28.6139391!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd38b3c7d9fb%3A0x40d5e7f6b38f5b8e!2sNew%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1695647386548!5m2!1sen!2sin"
+      width="100%"
+      height="300"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy">
+    </iframe>
+  </div>
+</section>
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Logo & Description -->
+    <div class="footer-logo">
+      <img src="images/logo.png" alt="EduRural Logo">
+      <p>EduRural empowers rural students through digital education, connecting villages with knowledge, teachers, and resources.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#classes">Classes</a></li>
+        <li><a href="#videos">Videos</a></li>
+        <li><a href="#ask">Ask a Teacher</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Social Media -->
+    <div class="footer-social">
+      <h3>Follow Us</h3>
+      <div class="social-links">
+        <a href="#"><img src="https://img.icons8.com/ios-filled/30/FFD700/facebook-new.png" alt="Facebook"></a>
+        <a href="#"><img src="https://img.icons8.com/ios-filled/30/FFD700/instagram-new.png" alt="Instagram"></a>
+        <a href="#"><img src="https://img.icons8.com/ios-filled/30/FFD700/youtube-play.png" alt="YouTube"></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Copyright -->
+  <div class="footer-bottom">
+    <p>© 2025 EduRural. All rights reserved. Made with ❤️ for Rural India.</p>
+  </div>
+</footer>
+
+</body>
+</html>

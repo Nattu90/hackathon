@@ -1,0 +1,161 @@
+/* ----------------------------------
+   EchoLearn - Attendance Page Styles
+   ---------------------------------- */
+
+body {
+  background-color: #f8f8f8;
+  color: #222;
+}
+
+.header.hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('images/attendance-bg.jpg') center/cover no-repeat;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+
+.attendance-section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.attendance-intro {
+  max-width: 700px;
+  margin: 10px auto 30px;
+  color: #555;
+}
+
+.role-select {
+  margin-bottom: 25px;
+}
+
+.role-select select {
+  padding: 8px 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+th, td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background-color: #FFD700;
+  color: #222;
+  font-weight: 600;
+}
+
+tr:hover {
+  background-color: #f4f4f4;
+}
+
+/* Attendance Status Colors */
+.present {
+  color: green;
+  font-weight: 600;
+}
+
+.absent {
+  color: red;
+  font-weight: 600;
+}
+
+/* Form Styling */
+.attendance-form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.attendance-form input,
+.attendance-form select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.attendance-form button {
+  background-color: #FFD700;
+  color: #222;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.attendance-form button:hover {
+  background-color: #fff;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.delete-btn {
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 6px 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.delete-btn:hover {
+  background-color: darkred;
+}
+
+.center-btn {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.back-home {
+  background-color: #FFD700;
+  color: #222;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.back-home:hover {
+  background-color: white;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+}
+
+@media screen and (max-width: 768px) {
+  .attendance-form {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  table {
+    font-size: 0.9rem;
+  }
+}

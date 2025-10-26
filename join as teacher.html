@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join as Teacher | EchoLearn</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="join-teacher.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header hero">
+    <div class="hero-content">
+      <h1>Join as a Teacher</h1>
+      <p>Be a part of our mission to make quality education accessible for every child.</p>
+    </div>
+  </header>
+
+  <!-- Intro Section -->
+  <section class="intro-section">
+    <h2>Why Teach with EchoLearn?</h2>
+    <p>
+      At EchoLearn, we believe teachers are the backbone of progress.  
+      By joining us, you’ll get a chance to guide rural students, share your expertise, and inspire the next generation of learners.
+    </p>
+  </section>
+
+  <!-- Form Section -->
+  <section class="form-section">
+    <h2>Apply Now</h2>
+    <p>Fill in your details to apply for a teaching position at EchoLearn.</p>
+
+    <form class="teacher-form" action="https://formspree.io/f/mqagknqe" method="post">
+      <div class="form-group">
+        <input type="text" name="name" placeholder="Full Name" required>
+      </div>
+
+      <div class="form-group">
+        <input type="email" name="email" placeholder="Email Address" required>
+      </div>
+
+      <div class="form-group">
+        <input type="tel" name="phone" placeholder="Contact Number" required>
+      </div>
+
+      <div class="form-group">
+        <input type="text" name="qualification" placeholder="Highest Qualification" required>
+      </div>
+
+      <div class="form-group">
+        <input type="text" name="subjects" placeholder="Subjects You Can Teach (e.g., Math, Science)" required>
+      </div>
+
+      <div class="form-group">
+        <input type="number" name="experience" placeholder="Years of Teaching Experience" min="0" required>
+      </div>
+
+      <div class="form-group">
+        <textarea name="message" rows="4" placeholder="Why do you want to join EchoLearn?" required></textarea>
+      </div>
+
+      <button type="submit" class="btn-submit">Submit Application</button>
+    </form>
+  </section>
+
+  <!-- Back to Home -->
+  <div class="center-btn">
+    <a href="index.html" class="back-home">← Back to Home</a>
+  </div>
+
+</body>
+</html>

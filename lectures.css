@@ -1,0 +1,132 @@
+/* -------------------------------
+   EchoLearn - Lectures Page Styles
+   ------------------------------- */
+
+/* General Layout */
+body {
+  background-color: #f9f9f9;
+  color: #222;
+}
+
+/* Hero/Header Section */
+.header.hero {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)), 
+              url('images/lectures-bg.jpg') center/cover no-repeat;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  padding: 0 20px;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  color: #f1f1f1;
+}
+
+/* Lectures Section */
+.lectures {
+  padding: 80px 40px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.lectures h2 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+.lecture-intro {
+  color: #555;
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto 50px;
+  line-height: 1.6;
+}
+
+/* Lecture Grid */
+.lecture-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* Lecture Card */
+.lecture-card {
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.lecture-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(255, 215, 0, 0.25);
+}
+
+.lecture-card video {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.lecture-card h3 {
+  color: #222;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.lecture-card p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Optional: Back to Home Button */
+.back-home {
+  display: inline-block;
+  margin-top: 40px;
+  text-decoration: none;
+  background-color: #FFD700;
+  color: #222;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.back-home:hover {
+  background-color: #fff;
+  color: #222;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .header.hero {
+    height: 50vh;
+  }
+
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .lecture-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lectures {
+    padding: 60px 20px;
+  }
+}

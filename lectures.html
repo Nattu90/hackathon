@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lectures | EchoLearn</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="lectures.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="images/logo.png" alt="EchoLearn Logo" />
+      <h1>EchoLearn</h1>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="lectures.html" class="active">Lectures</a>
+      <a href="notes.html">Notes</a>
+      <a href="assignments.html">Assignments</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="results.html">Results</a>
+    </div>
+    <a href="#" class="btn-join">Join Now</a>
+    <div class="menu-toggle">&#9776;</div>
+  </nav>
+
+  <!-- Header Section -->
+  <header class="header hero">
+    <div class="hero-content">
+      <h1>Interactive Video Lectures</h1>
+      <p>Learn from engaging lectures designed for conceptual clarity and visual understanding.</p>
+    </div>
+  </header>
+
+  <!-- Lecture Section -->
+  <section class="lectures">
+    <h2>Available Lectures</h2>
+    <p class="lecture-intro">Explore topic-wise lectures for different subjects. Click any video to start learning instantly!</p>
+
+    <div class="lecture-grid">
+      <!-- Lecture Card 1 -->
+      <div class="lecture-card">
+        <video controls poster="images/lecture1-thumb.jpg">
+          <source src="videos/lecture1.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <h3>Physics – Laws of Motion</h3>
+        <p>Understand Newton’s Laws and their real-life applications with engaging visuals.</p>
+      </div>
+
+      <!-- Lecture Card 2 -->
+      <div class="lecture-card">
+        <video controls poster="images/lecture2-thumb.jpg">
+          <source src="videos/lecture2.mp4" type="video/mp4" />
+        </video>
+        <h3>Chemistry – Chemical Reactions</h3>
+        <p>Dive into the world of reactions and equations with clear explanations and experiments.</p>
+      </div>
+
+      <!-- Lecture Card 3 -->
+      <div class="lecture-card">
+        <video controls poster="images/lecture3-thumb.jpg">
+          <source src="videos/lecture3.mp4" type="video/mp4" />
+        </video>
+        <h3>Biology – Human Digestive System</h3>
+        <p>Explore the fascinating process of digestion and absorption in humans.</p>
+      </div>
+
+      <!-- Lecture Card 4 -->
+      <div class="lecture-card">
+        <video controls poster="images/lecture4-thumb.jpg">
+          <source src="videos/lecture4.mp4" type="video/mp4" />
+        </video>
+        <h3>Mathematics – Trigonometric Ratios</h3>
+        <p>Master trigonometry with easy-to-follow explanations and visual demonstrations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <img src="images/logo.png" alt="EchoLearn Logo">
+        <p>EchoLearn empowers rural students with interactive learning, visual lectures, and accessible education resources.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lectures.html">Lectures</a></li>
+          <li><a href="notes.html">Notes</a></li>
+          <li><a href="assignments.html">Assignments</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h3>Follow Us</h3>
+        <div class="social-links">
+          <a href="#"><img src="images/facebook.svg" alt="Facebook" width="25"></a>
+          <a href="#"><img src="images/twitter.svg" alt="Twitter" width="25"></a>
+          <a href="#"><img src="images/instagram.svg" alt="Instagram" width="25"></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2025 EchoLearn | All Rights Reserved
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
